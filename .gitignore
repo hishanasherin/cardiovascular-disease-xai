@@ -1,0 +1,29 @@
+# Python virtual environments
+.venv/
+.venv-1/
+.venv-2/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Local data
+datasets/
+
+# Temporary files
+*.tmp
+*.log
+
+# Temporary project notes
+1. data.txt
+
+# Old / temporary files
+1. data.txt
+Untitled-1.ipynb
