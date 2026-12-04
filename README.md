@@ -24,7 +24,7 @@ The project includes two prediction tasks:
 
 
 
-2\. \*\*Previous Heart Attack Status Prediction\*\*
+2\. Previous Heart Attack Status Prediction
 
 &#x20;  - Dataset: NHANES-derived data
 
@@ -34,7 +34,7 @@ The project includes two prediction tasks:
 
 
 
-\## Technologies and Tools
+Technologies and Tools
 
 
 
@@ -56,7 +56,7 @@ The project includes two prediction tasks:
 
 
 
-\## Machine Learning Workflow
+Machine Learning Workflow
 
 
 
@@ -80,7 +80,7 @@ The project includes two prediction tasks:
 
 
 
-\## Model 1 — 10-Year CHD Risk
+Model 1 — 10-Year CHD Risk
 
 
 
@@ -90,7 +90,7 @@ The Framingham dataset is used to predict 10-year coronary heart disease risk.
 
 Final model:
 
-\*\*Logistic Regression\*\*
+Logistic Regression
 
 
 
@@ -106,7 +106,7 @@ ROC-AUC:
 
 
 
-\## Model 2 — Previous Heart Attack Status
+Model 2 — Previous Heart Attack Status
 
 
 
@@ -116,7 +116,7 @@ An NHANES-derived dataset is used to predict previous/self-reported heart attack
 
 Final model:
 
-\*\*Random Forest\*\*
+Random Forest
 
 
 
@@ -132,7 +132,7 @@ ROC-AUC:
 
 
 
-\## Explainable AI
+Explainable AI
 
 
 
@@ -144,7 +144,7 @@ The project uses SHAP to identify important features and explain individual pred
 
 
 
-\## Project Status
+Project Status
 
 
 
@@ -168,7 +168,7 @@ The project uses SHAP to identify important features and explain individual pred
 
 
 
-\## Future Work
+Future Work
 
 
 
