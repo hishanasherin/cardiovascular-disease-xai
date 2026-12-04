@@ -14,7 +14,7 @@ The project includes two prediction tasks:
 
 
 
-1\. \*\*10-Year Coronary Heart Disease (CHD) Risk Prediction\*\*
+1\. 10-Year Coronary Heart Disease (CHD) Risk Prediction
 
 &#x20;  - Dataset: Framingham
 
