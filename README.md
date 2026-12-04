@@ -1,8 +1,8 @@
-/textbf{Cardiovascular Disease Prediction Using Explainable AI}
+🔸CARDIOVASCULAR DISESASE PREDICTION USING EXPLAINABLE AI 
 
 
 
-Project Overview
+🔅Project Overview:
 
 
 
@@ -10,7 +10,7 @@ This project focuses on cardiovascular-related prediction using Machine Learning
 
 
 
-The project includes two prediction tasks:
+🔸The project includes two prediction tasks:
 
 
 
@@ -34,7 +34,7 @@ The project includes two prediction tasks:
 
 
 
-Technologies and Tools
+🔸Technologies and Tools
 
 
 
@@ -56,7 +56,7 @@ Technologies and Tools
 
 
 
-Machine Learning Workflow
+🔸Machine Learning Workflow
 
 
 
@@ -80,7 +80,7 @@ Machine Learning Workflow
 
 
 
-Model 1 — 10-Year CHD Risk
+*  Model 1 — 10-Year CHD Risk
 
 
 
@@ -88,25 +88,25 @@ The Framingham dataset is used to predict 10-year coronary heart disease risk.
 
 
 
-Final model:
+* Final model:
 
 Logistic Regression
 
 
 
-Classification threshold:
+* Classification threshold:
 
 \*\*0.55\*\*
 
 
 
-ROC-AUC:
+* ROC-AUC:
 
 \*\*0.6955\*\*
 
 
 
-Model 2 — Previous Heart Attack Status
+* Model 2 — Previous Heart Attack Status
 
 
 
@@ -114,25 +114,25 @@ An NHANES-derived dataset is used to predict previous/self-reported heart attack
 
 
 
-Final model:
+* Final model:
 
 Random Forest
 
 
 
-Classification threshold:
+* Classification threshold:
 
 \*\*0.25\*\*
 
 
 
-ROC-AUC:
+* ROC-AUC:
 
 \*\*0.8200\*\*
 
 
 
-Explainable AI
+* Explainable AI
 
 
 
@@ -144,7 +144,7 @@ The project uses SHAP to identify important features and explain individual pred
 
 
 
-Project Status
+* Project Status
 
 
 
@@ -168,7 +168,7 @@ Project Status
 
 
 
-Future Work
+* Future Work
 
 
 
